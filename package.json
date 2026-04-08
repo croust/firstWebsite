@@ -1,0 +1,13 @@
+{
+  "name": "assessment-scraper",
+  "version": "1.0.0",
+  "description": "Scraper for voltade.com/assessment",
+  "main": "scrape.js",
+  "scripts": {
+    "scrape": "node scrape.js",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.56.1"
+  }
+}
